@@ -1,11 +1,10 @@
 {
-    "repositories": [
-        { "packagist.org": false },
-        { "type": "vcs", "url": "https://ossmirror.ouryahoo.com/mirror-github/pear_Console_Getopt.git" },
-        { "type": "vcs", "url": "https://ossmirror.ouryahoo.com/mirror-github/sebastianbergmann_php-file-iterator.git" }
-    ],
     "require": {
-        "pear/console_getopt": "1.4.0",
         "phpunit/php-file-iterator": "^6.0"
+    },
+    "config": {
+        "platform": {
+            "php": "8.3.0"
+        }
     }
 }

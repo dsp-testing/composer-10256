@@ -4,59 +4,21 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cba95e496d218a0c1f3a3334c28d1ebf",
+    "content-hash": "5c345c2bc25ad0bd0a7b60fbfa52169a",
     "packages": [
-        {
-            "name": "pear/console_getopt",
-            "version": "v1.4.0",
-            "source": {
-                "type": "git",
-                "url": "https://ossmirror.ouryahoo.com/mirror-github/pear_Console_Getopt.git",
-                "reference": "ff3eecbbc5d6e9a243f70f7cf51ca7554e4bb470"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-0": {
-                    "Console": "./"
-                }
-            },
-            "include-path": [
-                "./"
-            ],
-            "license": [
-                "BSD-2-Clause"
-            ],
-            "authors": [
-                {
-                    "email": "andrei@php.net",
-                    "name": "Andrei Zmievski",
-                    "role": "Lead"
-                },
-                {
-                    "email": "stig@php.net",
-                    "name": "Stig Bakken",
-                    "role": "Developer"
-                },
-                {
-                    "email": "cellog@php.net",
-                    "name": "Greg Beaver",
-                    "role": "Helper"
-                }
-            ],
-            "description": "More info available on: http://pear.php.net/package/Console_Getopt",
-            "support": {
-                "issues": "http://pear.php.net/bugs/search.php?cmd=display&package_name[]=Console_Getopt",
-                "source": "https://github.com/pear/Console_Getopt"
-            },
-            "time": "2015-02-22T13:26:45+00:00"
-        },
         {
             "name": "phpunit/php-file-iterator",
             "version": "6.0.0",
             "source": {
                 "type": "git",
-                "url": "https://ossmirror.ouryahoo.com/mirror-github/sebastianbergmann_php-file-iterator.git",
+                "url": "https://github.com/sebastianbergmann/php-file-iterator.git",
                 "reference": "961bc913d42fe24a257bfff826a5068079ac7782"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-file-iterator/zipball/961bc913d42fe24a257bfff826a5068079ac7782",
+                "reference": "961bc913d42fe24a257bfff826a5068079ac7782",
+                "shasum": ""
             },
             "require": {
                 "php": ">=8.3"
@@ -75,6 +37,7 @@
                     "src/"
                 ]
             },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "BSD-3-Clause"
             ],
@@ -93,8 +56,15 @@
             ],
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-file-iterator/issues",
-                "security": "https://github.com/sebastianbergmann/php-file-iterator/security/policy"
+                "security": "https://github.com/sebastianbergmann/php-file-iterator/security/policy",
+                "source": "https://github.com/sebastianbergmann/php-file-iterator/tree/6.0.0"
             },
+            "funding": [
+                {
+                    "url": "https://github.com/sebastianbergmann",
+                    "type": "github"
+                }
+            ],
             "time": "2025-02-07T04:58:37+00:00"
         }
     ],
@@ -106,5 +76,8 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
+    "platform-overrides": {
+        "php": "8.3.0"
+    },
     "plugin-api-version": "2.6.0"
 }
